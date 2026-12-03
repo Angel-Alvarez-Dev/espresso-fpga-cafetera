@@ -10,8 +10,9 @@ del proyecto físico en una Nexys 4 DDR el 3 de diciembre de 2026.
 
 ## Abrir
 
-La dirección pública se indica en la descripción del repositorio y en su sección
-Deployments / github-pages. También se puede abrir index.html sin instalar paquetes.
+**Web pública:** https://angel-alvarez-dev.github.io/espresso-fpga-cafetera/
+
+También se puede abrir index.html sin instalar paquetes.
 oscuro.html ofrece el tema oscuro. Todo funciona en el navegador, sin servidor propio.
 
 ## Usar
